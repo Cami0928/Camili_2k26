@@ -1,0 +1,10 @@
+const prompt = require("prompt-sync")();
+let nome = prompt("Seu nome: ");
+let nomeAt = prompt("Nome da atendente: ");
+let tipo = prompt("Tipo do lanche: ");
+let tamanho = Number(prompt("Informe o tamanho: "));
+let bebida = prompt("Bebida: ");
+let sobremesa = prompt("Sobremesa: ");
+let pag = prompt("Tipo de pagamento: ");
+let cupom = prompt("Cupom: ");
+let valor = prompt("Valor pago: ");
